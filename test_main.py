@@ -10,4 +10,3 @@ def test_is_palindrome():
     assert is_palindrome("madam") is True
     assert is_palindrome("nurses run") is True
     assert is_palindrome("hello") is False
-
